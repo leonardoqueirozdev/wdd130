@@ -13,7 +13,7 @@
 
 body {
     font-family: var(--fonte-body);
-    color: #333;
+    color: #333333;
 }
 
 header, main, footer {
@@ -77,18 +77,19 @@ header nav a {
     display: inline-block;
 }
 
-header nav a:hover {
+header nav a:hover,
+header nav a:focus-visible {
     background-color: var(--cor-primaria);
     color: var(--cor-destaque);
 }
 
-/* Hero preservando seu estilo */
+/* Hero preservando estilo */
 .hero {
     position: relative;
     min-height: 450px;
     text-align: center;
-    background-color: #0d3b66;
-    color: white;
+    background-color: var(--cor-primaria);
+    color: #ffffff;
     padding: 20px;
     margin-bottom: 20px;
 }
@@ -107,7 +108,7 @@ header nav a:hover {
     top: 20px;
     left: 50%;
     transform: translateX(-50%);
-    background-color: rgba(13, 59, 102, 0.9);
+    background-color: var(--cor-primaria);
     color: var(--cor-destaque);
     padding: 10px 20px;
     border-radius: 4px;
@@ -122,8 +123,8 @@ header nav a:hover {
     bottom: 20px;
     left: 50%;
     transform: translateX(-50%);
-    background-color: rgba(13, 59, 102, 0.9);
-    color: white;
+    background-color: var(--cor-primaria);
+    color: #ffffff;
     padding: 15px;
     border-radius: 4px;
     width: 80%;
@@ -161,7 +162,7 @@ header nav a:hover {
     display: block;
 }
 
-/* Seção A aventura está te esperando! (5 figure em linha) */
+/* Seção A aventura está te esperando! */
 .galeria-aventura {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -198,7 +199,132 @@ header nav a:hover {
 .galeria-aventura figcaption {
     margin-top: 6px;
     font-size: 0.8rem;
-    color: #333;
+    color: #333333;
+}
+
+/* Página Fale Conosco (contato.html) */
+.empresa-dados {
+    font-style: normal;
+    text-align: center;
+}
+
+.empresa-dados p {
+    margin: 4px 0;
+    padding: 0;
+}
+
+.empresa-dados a {
+    color: var(--cor-primaria);
+    font-weight: 600;
+}
+
+.contato-grade {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 18px;
+    align-items: start;
+}
+
+.mapa-box iframe {
+    width: 100%;
+    height: 320px;
+    border: 0;
+    border-radius: 4px;
+    display: block;
+}
+
+.form-contato,
+.linha-campo,
+.grupo-radio {
+    display: grid;
+    gap: 8px;
+}
+
+.linha-campo label {
+    font-weight: 600;
+    color: var(--cor-primaria);
+}
+
+.linha-campo input[type="text"],
+.linha-campo input[type="email"],
+.linha-campo textarea {
+    width: 100%;
+    padding: 8px 10px;
+    font-family: var(--fonte-body);
+    font-size: 0.95rem;
+    color: #222222;
+    background-color: #ffffff;
+    border: 1px solid #555555;
+    border-radius: 4px;
+}
+
+.grupo-radio {
+    border: 1px solid #888888;
+    border-radius: 4px;
+    padding: 10px 12px;
+}
+
+.grupo-radio legend {
+    font-weight: 700;
+    color: var(--cor-primaria);
+    padding: 0 6px;
+}
+
+.opcao-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    color: #222222;
+    cursor: pointer;
+}
+
+.btn-enviar {
+    justify-self: start;
+    padding: 10px 20px;
+    font-family: var(--fonte-titulo);
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #ffffff;
+    background-color: var(--cor-primaria);
+    border: 2px solid var(--cor-primaria);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-enviar:hover,
+.btn-enviar:focus-visible {
+    background-color: var(--cor-destaque);
+    color: #111111;
+}
+
+.equipe-grade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 12px;
+}
+
+.equipe-grade figure {
+    margin: 0;
+    text-align: center;
+    min-width: 0;
+}
+
+.equipe-grade img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 4px;
+    display: block;
+}
+
+.equipe-grade figcaption {
+    margin-top: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--cor-primaria);
 }
 
 /* Rodapé com os 3 ícones alinhados horizontalmente à direita */
@@ -235,4 +361,11 @@ footer p {
     width: 24px;
     height: 24px;
     display: block;
+}
+
+@media (max-width: 720px) {
+    .contato-grade,
+    .equipe-grade {
+        grid-template-columns: 1fr;
+    }
 }
