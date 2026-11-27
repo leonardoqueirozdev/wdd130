@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fale Conosco da RIF Salvador BA. Consulte endereço, telefone, e-mail, mapa, nossa equipe de guias e envie dúvidas, perguntas sobre reservas ou sugestões.">
+    <meta name="author" content="Leonardo Queiroz">
+    <title>Fale Conosco - Rafting Salvador BA</title>
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+<body>
+    <header>
+        <img src="imagens/logo.png" alt="Logotipo da Empresa de Rafting">
+        <nav aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="passeios.html">Passeios</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contato-main">
+        <section class="empresa-cabecalho" aria-labelledby="titulo-empresa">
+            <h1 id="titulo-empresa">RIF Salvador BA</h1>
+            <address class="empresa-dados">
+                <p>Av. Contorno, 1200 — Comércio, Salvador - BA, 40015-000</p>
+                <p>+55 71 3333-4455 | +55 71 99999-8877</p>
+                <p><a href="mailto:contato@raftingsalvador.com.br">contato@raftingsalvador.com.br</a></p>
+            </address>
+        </section>
+
+        <section class="contato-principal" aria-label="Mapa e formulário de contato">
+            <div class="contato-grade">
+                <div class="mapa-box">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9!2d-38.51!3d-12.97!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU4JzEyLjAiUyAzOMKwMzAnMzYuMCJX!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+                        width="600"
+                        height="350"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Localização da RIF Salvador BA no Google Maps">
+                    </iframe>
+                </div>
+
+                <form class="form-contato" action="#" method="post">
+                    <div class="linha-campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Digite aqui">
+                    </div>
+
+                    <div class="linha-campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required placeholder="Digite aqui">
+                    </div>
+
+                    <fieldset class="grupo-radio">
+                        <legend>Propósito da Mensagem</legend>
+
+                        <label class="opcao-item">
+                            <input type="radio" id="consulta-geral" name="proposito" value="Consulta Geral" checked>
+                            Consulta Geral
+                        </label>
+
+                        <label class="opcao-item">
+                            <input type="radio" id="pergunta-reserva" name="proposito" value="Pergunta sobre Reserva">
+                            Pergunta sobre Reserva
+                        </label>
+
+                        <label class="opcao-item">
+                            <input type="radio" id="sugestao-site" name="proposito" value="Sugestão de Site">
+                            Sugestão de Site
+                        </label>
+                    </fieldset>
+
+                    <div class="linha-campo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Digite aqui"></textarea>
+                    </div>
+
+                    <div class="linha-campo">
+                        <label class="opcao-item">
+                            <input type="checkbox" id="newsletter" name="newsletter" value="Quero receber a newsletter mensal">
+                            Quero receber a newsletter mensal
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="equipe-bloco" aria-labelledby="titulo-equipe">
+            <h2 id="titulo-equipe">Estamos Aqui para Serví-lo</h2>
+            <div class="equipe-grade">
+                <figure>
+                    <img src="imagens/guia1.jpg" alt="Foto do Guia 1 - Guia Chefe de Rio">
+                    <figcaption>Guia 1 — Guia Chefe de Rio</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/guia2.jpg" alt="Foto do Guia 2 - Coordenador de Passeios">
+                    <figcaption>Guia 2 — Coordenador de Passeios</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/guia3.jpg" alt="Foto do Guia 3 - Instrutor de Segurança">
+                    <figcaption>Guia 3 — Instrutor de Segurança</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - RIF Salvador BA - Leonardo Queiroz Bastos Gomes</p>
+        <nav class="redes-sociais" aria-label="Redes sociais">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+                <img src="imagens/facebook.svg" alt="Logotipo do Facebook" width="24" height="24">
+            </a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                <img src="imagens/instagram.svg" alt="Logotipo do Instagram" width="24" height="24">
+            </a>
+            <a href="https://www.linkedin.com/in/lgomes-dev" target="_blank" rel="noopener noreferrer">
+                <img src="imagens/linkedin.svg" alt="Logotipo do LinkedIn" width="24" height="24">
+            </a>
+        </nav>
+    </footer>
+</body>
+</html>
